@@ -101,4 +101,4 @@ This project is in the public domain within the United States, and copyright and
 
 All contributions to this project will be released under the CC0 dedication. By submitting a pull request or issue, you are agreeing to comply with this waiver of copyright interest.
 
-Source adaptation: [README standard sources](README.md#standard-sources).
+Source adaptation: [preserved source attribution](https://github.com/DSACMS/indelegible/blob/832da47760ba993f202e22a6f0e7a2803b80959c/PROVENANCE.md#standard-policy-adaptation).

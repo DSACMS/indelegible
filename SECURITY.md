@@ -33,4 +33,4 @@ This policy describes *what systems and types of research* are covered under thi
 policy, *how to send* us vulnerability reports, and *how long* we ask security
 researchers to wait before publicly disclosing vulnerabilities.
 
-Source and adaptation: [README standard sources](README.md#standard-sources).
+Source and adaptation: [preserved source attribution](https://github.com/DSACMS/indelegible/blob/832da47760ba993f202e22a6f0e7a2803b80959c/PROVENANCE.md#standard-policy-adaptation).

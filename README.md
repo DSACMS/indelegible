@@ -168,23 +168,6 @@ and metadata while keeping one standing workflow in AGENTS.md. Ordinary harness
 use needs only the current files. The human authorized distribution of the
 historical original under CC0; no original date or sole authorship is inferred.
 
-### Standard sources
-
-The participation documents adapt verified repo-scaffolder templates at
-`172e445ce022d98d06b457ca03a0a5cb8e4b1dad`, restored through the preserved edition.
-Their CMS reporting channel, AI-use recommendations, conduct provisions and
-Contributor Covenant/USDS/Justice40 credits retain their adopted meaning. These
-are retained sources, not a new verification of today's external policies.
-We adhere to the [CMS Open Source Policy](https://github.com/CMSGov/cms-open-source-policy/blob/f4b95dfeaf823c7f28df7b3db89d75c6ce86dc30/Policy.md).
-
-[code.json](code.json) uses CMS schema 2.1.0 from gov-codejson revision
-`06c7d5083f7dd7ecef0240fb7baa7453662fd583`. CMS OSPO ownership, internal maintenance,
-FISMA Low, group CMS/OHTP/OSPG, laborHours 10, contract number 0, related system
-libyears and AI inventory ID 0 were supplied by the commissioning human. Labor is
-an attributed value, not a measured COCOMO result. The retained forks count is the
-prior inventory snapshot, not a fresh usage measurement. No validation software
-or hosted automation is supplied by this repository.
-
 ## Public domain
 
 This project is in the public domain within the United States, and copyright and related rights in the work worldwide are waived through the [CC0 1.0 Universal public domain dedication](https://creativecommons.org/publicdomain/zero/1.0/) as indicated in [LICENSE](LICENSE).

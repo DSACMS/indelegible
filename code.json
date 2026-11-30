@@ -1,7 +1,7 @@
 {
   "name": "Indelegible",
   "description": "Readable repository guidance for understanding, directing and continuing agent-assisted software work.",
-  "longDescription": "Indelegible is an experimental documentation harness for maintainers, contributors and people directing agent-assisted software work. It preserves human context through readable guidance, scoped authority, specification and planning outlines, dependency-ready tasks, independent review, bounded correction, convergence and recovery. Reading and using the harness requires no runtime, package installation or hosted automation.",
+  "longDescription": "Indelegible is an experimental documentation harness for maintainers, contributors and people directing agent-assisted software work. It preserves human context through readable guidance, scoped authority, specification and planning outlines, dependency-ready tasks, independent review, bounded correction, convergence and recovery. Reading and using the harness requires no runtime, package installation or hosted automation. Metadata uses CMS schema 2.1.0 from gov-codejson revision 06c7d5083f7dd7ecef0240fb7baa7453662fd583. laborHours is human-supplied rather than a measured COCOMO result. The reuseFrequency.forks count is a retained snapshot, not a current usage measurement.",
   "status": "Development",
   "permissions": {
     "licenses": [
@@ -41,7 +41,7 @@
   "SBOM": "None",
   "date": {
     "created": "2026-11-25T12:21:25-05:00",
-    "metadataLastUpdated": "2026-11-30T14:59:33Z"
+    "metadataLastUpdated": "2026-11-30T15:37:32Z"
   },
   "tags": [
     "agent-assisted-development",

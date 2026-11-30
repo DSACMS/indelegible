@@ -17,4 +17,4 @@ This Code of Conduct is adapted from the [Contributor Covenant](http://contribut
 This CODE_OF_CONDUCT.md was originally forked from the [United States Digital Service](https://usds.gov) [Justice40](https://thejustice40.com) open source [repository](https://github.com/usds/justice40-tool), and we would like to acknowledge and thank the community for their contributions.
 
 
-Source and adaptation: [README standard sources](README.md#standard-sources).
+Source and adaptation: [preserved source attribution](https://github.com/DSACMS/indelegible/blob/832da47760ba993f202e22a6f0e7a2803b80959c/PROVENANCE.md#standard-policy-adaptation).
