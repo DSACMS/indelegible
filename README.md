@@ -13,50 +13,49 @@ They may be you, returning tomorrow.
 
 ## Use the harness
 
-Start with one change someone already needs. This README provides a task outline
-and working practices. [STARTER.md](STARTER.md) helps you recover an interrupted
-task. [AGENTS.md](AGENTS.md) gives agents this repository's instructions.
-There is no runtime, installation or hosted workflow to set up.
+Start with one change someone already needs. [AGENTS.md](AGENTS.md) holds the
+operating instructions: a small-task path, a substantial development lifecycle,
+review and recovery. The [artifact outlines](templates/README.md) help you write a
+specification, plan, task graph or bounded maintenance record when the work needs
+one. There is no runtime, installation or hosted workflow to set up.
 
 Our mission is to help people understand, direct and continue the work. Our vision
 is that someone who was absent can make the next safe change without reconstructing
 the original conversation. Indelegible treats that understanding as part of the work.
 
-CMS Open Source Program Office maintains the project. Indelegible optimizes for
-human context: the understanding, agency and continuity a person needs to carry
-work forward. These are design commitments, not measured gains.
+CMS Open Source Program Office owns and internally maintains the project within
+CMS/OHTP/OSPG. Indelegible optimizes for human context: the understanding, agency
+and continuity a person needs to carry work forward. These are design commitments,
+not measured gains.
 
 [Begin a task](#begin-one-useful-task) · [Principles](#principles) ·
-[Working practices](#working-practices) · [Return to a task](#return-and-transfer) ·
-[Participate](#participation) · [Origin and editions](#origin-and-editions)
+[Evidence and limits](#evidence-and-limits) · [Participate](#participation) ·
+[Origin and sources](#origin-and-sources)
 
 ## Begin one useful task
 
 Choose a small, real question. An instruction may leave a contributor unsure which
 action is allowed next. Begin with that instruction and the answer they need.
-Before designing a solution, ask:
+Describe a result someone can judge, using the input and minimum evidence needed
+to answer the question. A partial or negative answer can still help someone decide
+what to do next.
 
-> For this real input, what minimum evidence and smallest bounded capability
-> would produce a useful result?
+The [small-task path](AGENTS.md#choose-a-task-path) uses five fields in an existing
+issue or task note: question and input, authority, limits and stop, acceptance, and
+current state. It gives a determined edit enough structure without creating a set
+of empty process files.
 
-Describe a result someone can judge. Name the input, the expected observation and
-any refusal or limit that matters. A partial or negative answer can still help
-someone decide what to do next.
+For substantial uncertain work, follow the
+[development lifecycle](AGENTS.md#develop-substantial-work). Approved requirements
+belong in the feature's specification. Its plan carries architecture; its tasks
+carry ordered execution work. Reviews and validation evidence stay with that
+feature. The standing instructions explain how to move through those stages
+within the human's grant.
 
-Use an existing issue or task note for a short outline:
-
-- **Question and real input:** State what the person needs to learn or change.
-- **Authority:** Name who approved the edits, checks, access and local commits.
-- **Limits and stop:** State what is outside the task and which consequential
-  decision would require returning to the human.
-- **Acceptance:** Describe the observable result, required checks and review.
-- **State:** Identify the commit or snapshot, prepared work, actions taken and
-  results checked. Include findings, missing evidence, unrelated work to preserve
-  and the next action.
-
-Read the destination repository's instructions and inspect its actual working
-state. Preserve unrelated changes. Then take the next authorized step. Keep the
-record as small as the task allows; a new set of process files is not required.
+When returning to interrupted work, use the
+[continuation questions](AGENTS.md#complete-and-continue) to recover actual state
+and the next authorized action. You do not need the original conversation to find
+the recorded decisions. A missing decision or observation must still be identified.
 
 ## Principles
 
@@ -66,141 +65,58 @@ someone else with unexplained maintenance is a cost to account for.
 
 ### Keep decisions with the work
 
-A decision should survive the conversation that produced it. Keep approved scope,
-decisions and sanitized evidence with their repository owners. Link to an existing
-owner before copying its history elsewhere.
+A decision should survive the conversation that produced it. Human-readable
+requirements, approved decisions and sanitized evidence give the next person
+something they can inspect and challenge. When code, decisions and evidence
+disagree, the disagreement matters.
 
-New prompts can carry intent, changes, new authority and evidence pointers.
-Promptextual minimization means reducing repeated context reconstruction. Keep the
-human-readable detail and original inputs people need; a plausible summary cannot
-replace a missing original.
+New prompts can carry intent, changes and evidence pointers. Promptextual
+minimization means reducing repeated context reconstruction. It preserves the
+detail and original inputs people need to understand the work.
 
 ### Make the work readable
 
 Write for the least experienced maintainer reasonably expected to work on the
-project. Use direct control flow, descriptive names and tests that explain
-behavior. Give an abstraction a job before giving it a home. Keep error handling
-explicit and prefer less required context when alternatives are similarly correct.
+project. Direct explanations, descriptive names and visible reasons make a change
+easier to maintain. Give an abstraction a job before giving it a home.
 
-Readable code, evidence and decisions form authoritative infrastructure with
-different roles. Code carries implemented behavior. Approved decisions govern
-intended behavior. Evidence supports claims about what happened. Make disagreements
-visible and resolve them. Commits should explain changes; release notes, where a
-project has releases, should explain their consequences for users.
+Readable work includes the evidence behind a claim. A dependency inventory, for
+example, may show which declarations were found. That alone does not show what
+was built or deployed. A useful answer states its limits as clearly as its result.
 
 ### Give people meaningful control
 
 Human oversight should give people control they can exercise. People choose the
-goal, set limits and make consequential decisions. A bounded grant lets authorized
-work continue without repeated permission or routine message relay through the human.
+goal, set limits and make consequential decisions. A bounded grant lets capable
+actors carry routine work forward without repeated permission or message relay.
 
-Continue work and its approved checks across restarts and task-number changes.
-Return to the human when authority conflicts or a consequential decision is missing.
-Continue other work that does not depend on that decision.
-
-## Working practices
+Understanding, authority, evidence and execution do different jobs. Understanding
+helps someone judge a change. Authority permits an action. Evidence supports a
+claim about what happened. A prepared command is still only prepared until it runs.
+The [actor guidance](AGENTS.md#actors-and-routing) makes those responsibilities
+explicit.
 
 ### Ask whether the result is useful
 
 Report what someone can now understand or do. A result can meet its specification
-and pass tests while leaving the original question unanswered. Report both
-conformance and usefulness.
+and pass tests while leaving the original question unanswered. Minimum sufficient
+evidence for one claim may be inadequate for a stronger claim.
 
-A dependency inventory, for example, can show which declarations were found.
-That alone does not show what was built or deployed. State the claim, its minimum
-sufficient evidence, the accepted policy and contradictions that would defeat it.
-Stronger assurance is a separate undertaking. Keep the approved scope and evidence
-standard even when the answer is negative.
+The operating instructions turn these distinctions into practical questions:
+[what kind of shortfall occurred](AGENTS.md#discover-the-useful-question),
+[what review established](AGENTS.md#review-correct-and-converge), and
+[when a closed feature needs maintenance](AGENTS.md#maintain-a-closed-feature).
 
-### Classify the shortfall
+### Keep participation accessible
 
-When work falls short, identify what is missing or wrong before choosing a response.
+People have different resources. Readable obligations and smaller review
+assignments can give another contributor, model or human a way to continue the
+same work. Accessible routes still owe the required evidence; their availability
+does not establish model equivalence.
 
-| Class | Meaning | Response |
-| --- | --- | --- |
-| Evidence | Necessary facts are absent or insufficient. | Find the smallest admissible input; do not guess it. |
-| Policy | The approved rules exclude the case or need a new decision. | Name the rule and the human choice it requires. |
-| Defect | Behavior violates the approved contract. | Compare expected and actual behavior, then correct within authority. |
-| Resource Ceiling | A bounded allowance prevented further work. | Identify the exhausted limit and unfinished work before proposing a change. |
-
-A missing file may be an evidence gap. A rule that deliberately excludes it may
-be a policy limit. Misreading a supported file may be a defect. An exhausted
-request budget may be a resource ceiling. Causes can be mixed, and unknown causes
-should stay unknown. Classification grants no new access, policy or allowance.
-
-### Attribute actions and authority
-
-For each consequential step, name who observes, decides, acts and verifies.
-Record where the result can be found.
-
-| Actor | Contribution and limit |
-| --- | --- |
-| Human Authority | Chooses intent, consequential decisions, grants, exceptions and publication. Approval cannot create missing evidence. |
-| Author/Orchestrator | Recovers state, prepares or performs authorized work, arranges supported reviews and reconciles findings. Self-review is separate from independent review. |
-| Fresh Independent Reviewer | Inspects the actual candidate and evidence within a stated scope. Agreement does not grant new authority. |
-| Conversational Synthesis | Connects evidence and interpretations. Attribute it separately from execution and verification. |
-
-A tool's capability describes what it can do. The grant determines what it may do.
-A proposal records intended work; an execution record says what actually ran;
-verification supports a stated result. A prepared command or simulation does not
-establish that the real action occurred. Publication needs its own authority and
-execution evidence.
-
-### Review and correct proportionately
-
-Use independent review when the task or its consequences require it. Give the
-reviewer a named commit or preserved snapshot, the authority and limits, and the
-underlying evidence. They should inspect the work rather than rely on the author's
-account. Match reviewer count to the actual obligation.
-
-Keep coverage, findings and verdict separate. A completed review can call for
-revision. An incomplete review leaves an evidence gap; it does not alone establish
-a defect. Preserve the original finding, make the bounded correction and preserve
-the revised candidate for focused verification. Check related behavior too.
-Retain rejected findings with their reasons. Agreement cannot erase a material issue.
-
-### Maintain after convergence
-
-A closed feature stays closed on its recorded contract and evidence. When a real
-input reveals a material problem, refer to that record and classify the shortfall.
-Describe the smallest correction, order the work and required regression checks,
-then implement within authority and obtain focused review.
-
-Discovery, planning, tasks, implementation and review can share a small record.
-Reopen product authority when the contract must change. Stop when required findings
-and evidence are resolved within scope, or when the next step needs a new decision.
-Optional checks should not become required predecessors by accident.
-
-### Return and transfer
-
-Before an interruption, save the candidate, authority, completed checks, unresolved
-findings, protected work, next action and stopping reason. On return, use
-[STARTER.md](STARTER.md) to recover those answers from current instructions, the
-task grant and actual working state. Missing observations stay missing. A read-only
-recovery task reports the next execution step without taking it.
-
-Keep canonical decisions and sanitized evidence with their owners. Put necessary
-private operational references in authorized repository-associated storage. Verify
-its availability and exclusion from tracking, and name it in the handoff. Keep
-credentials, trust material, private paths and real operational state out of shared
-examples. Local durability is not backup or permission to retain secrets.
-
-### Keep the harness useful
-
-People have different resources. Keep obligations readable and offer routes to the
-required evidence through available models, smaller reviews, other reviewers or
-humans. A premium model name should not be a quality gate. These routes still owe
-the required evidence; offering them does not establish model equivalence.
-
-Record actual results, failures, corrections, limits and next decisions. Additional
-observations should benefit contributors and have informed participation. Do not
-score individuals from requests for help or assume fewer human interventions are
-always better. Leave unavailable telemetry unavailable. If time or credits are
-recorded, distinguish elapsed waiting and account readings from task costs.
-
-After useful work, ask what helped, what confused the next person and which ceremony
-can be retired. Prefer one clear owner and a small record to repeated procedures.
-Humanic development names this emphasis on understanding, agency and continuity.
+The harness has a maintenance cost too. Its documents should help people act and
+understand. Retiring unnecessary ceremony is part of maintaining it. Humanic
+development names this emphasis on understanding, agency and continuity.
 Maintainerware describes work produced through the approach; contribunomics is
 broader than this harness. These are working terms, without claims of a formal
 taxonomy, novelty or community adoption.
@@ -223,29 +139,51 @@ cannot guarantee continuity or comprehension.
 
 CMS OSPO maintains Indelegible. Ask public questions through
 [issues](https://github.com/DSACMS/indelegible/issues), or propose a focused pull
-request against `main`. Explain the question, change and checks you performed.
-Disclose AI assistance and take responsibility for the work you submit. Be respectful
-and make room for others to contribute.
+request against `main`. [CONTRIBUTING.md](CONTRIBUTING.md) explains the contribution
+path and AI-use policy. [COMMUNITY.md](COMMUNITY.md) describes participation and
+responsibility. Participants follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 For policy or conduct questions, contact
-[opensource@cms.hhs.gov](mailto:opensource@cms.hhs.gov). Report sensitive security
-concerns through [CMS Bugcrowd](https://bugcrowd.com/cms-vdp), following the
-[CMS disclosure policy](https://www.cms.gov/about-cms/information-systems/privacy/vulnerability-disclosure-policy).
+[opensource@cms.hhs.gov](mailto:opensource@cms.hhs.gov). [SECURITY.md](SECURITY.md)
+gives the CMS reporting channel and disclosure policy for sensitive concerns.
 Keep private information out of public issues.
 
-## Origin and editions
+## Origin and sources
 
 Indelegible grew from practices recorded while building libyears. The initial
-extraction used revision `616f14e67b25c4935fb77bf4c16acc96e7cb0226`, including
-`maintenance/recovery-starter/STARTER.md`. The starter here is adapted for this
-edition. Later NuGet, Maven and SBOM experience informed the guidance. Libyears is
-an originating case study, not a dependency or governing instruction source. The
-adapted source material was dedicated under CC0-1.0.
+extraction used revision `616f14e67b25c4935fb77bf4c16acc96e7cb0226`. The lifecycle
+and recovery guidance now in AGENTS.md also adapts `AGENTS.md`, `SDD_WORKFLOW.md`,
+`AGENT_ROUTING.md` and `observations/README.md` at
+`a055a965d19cf7cdd1760bf03c46b5eed78a7f5f`. Feature 004/005 review and retrospective
+records and `maintenance/nuget-repository-sources/` informed the adaptation.
+Later NuGet, Maven and SBOM experience informed the principles. Libyears is an
+originating case study, not a dependency or governing instruction source. Its
+adapted material was dedicated under CC0-1.0; [LICENSE](LICENSE) retains that
+notice's substantive text.
 
-The human selected this smaller main edition and preserved the complete fuller
-edition on `Tier2-outbound-full`. That branch holds the Tier2 proposals, policy and
-inventory files, detailed provenance, original exploratory note and full synthetic
-witness/evaluation records. Ordinary use of this harness needs only the files here.
+`Tier2-outbound-full` at `832da47760ba993f202e22a6f0e7a2803b80959c` preserves the
+fuller edition's provenance, historical original, recovery handout, frozen synthetic
+evidence and outbound proposals. Main selectively restores participation documents
+and metadata while keeping one standing workflow in AGENTS.md. Ordinary harness
+use needs only the current files. The human authorized distribution of the
+historical original under CC0; no original date or sole authorship is inferred.
+
+### Standard sources
+
+The participation documents adapt verified repo-scaffolder templates at
+`172e445ce022d98d06b457ca03a0a5cb8e4b1dad`, restored through the preserved edition.
+Their CMS reporting channel, AI-use recommendations, conduct provisions and
+Contributor Covenant/USDS/Justice40 credits retain their adopted meaning. These
+are retained sources, not a new verification of today's external policies.
+We adhere to the [CMS Open Source Policy](https://github.com/CMSGov/cms-open-source-policy/blob/f4b95dfeaf823c7f28df7b3db89d75c6ce86dc30/Policy.md).
+
+[code.json](code.json) uses CMS schema 2.1.0 from gov-codejson revision
+`06c7d5083f7dd7ecef0240fb7baa7453662fd583`. CMS OSPO ownership, internal maintenance,
+FISMA Low, group CMS/OHTP/OSPG, laborHours 10, contract number 0, related system
+libyears and AI inventory ID 0 were supplied by the commissioning human. Labor is
+an attributed value, not a measured COCOMO result. The retained forks count is the
+prior inventory snapshot, not a fresh usage measurement. No validation software
+or hosted automation is supplied by this repository.
 
 ## Public domain
 
