@@ -5,7 +5,8 @@ standing agent instructions, lifecycle, routing and recovery guidance.
 [README.md](README.md) introduces the purpose and principles. The human's grant
 authorizes work; these documents and their links grant no new access or execution.
 
-[Authority](#authority-and-artifact-owners) · [Task paths](#choose-a-task-path) ·
+[Authority](#authority-and-artifact-owners) · [References](#adopted-references) ·
+[Task paths](#choose-a-task-path) ·
 [Lifecycle](#develop-substantial-work) · [Review](#review-correct-and-converge) ·
 [Maintenance](#maintain-a-closed-feature) · [Actors](#actors-and-routing) ·
 [Continuation](#complete-and-continue)
@@ -59,6 +60,37 @@ carries established decisions and sanitized evidence. Materialize necessary exac
 inputs; a plausible summary cannot replace a missing original. Reducing repeated
 context reconstruction must preserve the detail people need to understand the work.
 
+## Adopted references
+
+The commissioning human adopts [GitHub Spec Kit](https://github.com/github/spec-kit)
+as the current SDD reference. Its separation of user needs, technical planning and
+dependency-aware tasks informs this workflow and the artifact outlines. It is a
+GitHub toolkit, not a universal or foundation-governed SDD standard. This repository
+uses the conventions without installing Spec Kit, providing its commands or
+importing its template directory, constitution file or automation.
+
+The comparison used revision `490cd299f4a6143d090fb006a6446832603fdc38`.
+Spec Kit's [evolution guide](https://github.com/github/spec-kit/blob/490cd299f4a6143d090fb006a6446832603fdc38/docs/how-to/evolving-specs.md)
+distinguishes a defect from changed intent; its
+[persistence guide](https://github.com/github/spec-kit/blob/490cd299f4a6143d090fb006a6446832603fdc38/docs/how-to/persisting-specs.md)
+leaves retention conventions to the team. Here, demonstrated libyears practice
+informs frozen independent reviews, attributed execution grants and preservation
+of closed feature contracts. The shortfall taxonomy below governs the response to
+failure. Spec Kit's broader philosophy about debugging through specification
+changes does not justify rewriting a contract to accept faulty implementation.
+
+Spec Kit's convergence command can append corrective tasks. Indelegible uses a
+read-only independent assessment followed by separately recorded, authorized
+correction. Required evidence and review coverage remain explicit; no automatic
+generation, model equivalence or efficiency guarantee is adopted.
+
+[AGENTS.md](https://agents.md/) is the adopted repository-instruction entry format;
+it does not prescribe this SDD lifecycle. [Agent Skills](https://agentskills.io/specification)
+is the future packaging reference for reusable procedures, whose instruction file
+is named `SKILL.md`. Packaging is deferred below; no skill is required to use the
+current harness. Libyears-derived practice, these adopted conventions and local
+adaptations have distinct provenance; their combination remains experimental.
+
 ## Choose a task path
 
 A small editorial correction may use one issue or short task record and an
@@ -89,11 +121,19 @@ what minimum evidence and smallest bounded capability would produce a useful
 result?** Inspect existing behavior, decisions and available evidence. Identify
 alternatives, exclusions and unresolved consequential choices before designing.
 
+Keep observations, assumptions, alternatives and open decisions in an existing
+issue or scoped discovery note; `discovery.md` beside a feature is an option.
+End discovery with a bounded recommendation to proceed, clarify, defer or stop,
+the evidence behind it and the decision owner. Record human selection where it is
+consequential. A selected outcome and the next stage's grant allow specification;
+a promising idea alone does not. No separate discovery file is mandatory.
+
 State the claim and its minimum sufficient evidence. An inventory of declarations,
 for example, does not establish what was deployed. Keep optional stronger assurance
 separate. Do not weaken the evidence standard to obtain a positive result.
 
-Classify shortfalls before choosing a response. Mixed or unknown causes stay visible.
+Classify shortfalls before proposing a specification or configuration change.
+Mixed or unknown causes stay visible.
 
 | Class | Meaning and response |
 | --- | --- |
@@ -203,6 +243,11 @@ not a vote or author confidence. Stop when required obligations are resolved
 within scope or the next action needs new authority. Record remaining limitations
 and ordinary-user usefulness separately from contract conformance.
 
+Assess the frozen candidate read-only and record gaps before changing it. Necessary
+missing evidence or unfinished required review prevents a convergence claim;
+completing the inspection alone does not establish acceptance. Route findings into
+the correction loop above, preserving the original assessment and the new candidate.
+
 ## Maintain a closed feature
 
 A closed feature retains its historical contract and results. When a real input
@@ -244,6 +289,13 @@ broad reviews when useful, preserve missing coverage and reconcile interactions.
 Delegation and parallel work need applicable authority; this guidance grants no
 standing fan-out. Let authorized actors exchange determined results without making
 the human a routine message relay.
+
+If an agent reaches a resource ceiling before completing review, preserve the
+candidate, inspected coverage, findings and remaining obligations. Continue through
+smaller assignments or an alternate or human reviewer within authority. If that
+requires a new allowance or appointment, identify that specific human decision.
+The required gate remains open until its evidence exists; one exhausted attempt
+neither establishes a product defect nor permanently excludes the work from review.
 
 ## Complete and continue
 
@@ -291,3 +343,11 @@ evidence, human-supplied facts, actual results, corrections and unknowns. Leave
 unavailable runtime/model/credit telemetry unavailable. Waiting is not necessarily
 active work, and account readings are not exact task billing. Never score people
 from help requests or claim causal savings from a successful continuation.
+
+## Deferred work
+
+After this methodology is reviewed, consider a separately authorized extraction
+of libyears development procedures, followed by packaging reusable Indelegible
+procedures using the Agent Skills specification. These are deferred possibilities,
+not approved implementation tasks or evidence that the packaging works. Keep the
+workflow here until a later grant selects what to extract and how to maintain it.

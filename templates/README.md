@@ -5,6 +5,16 @@ feature or maintenance location named in [AGENTS.md](../AGENTS.md#authority-and-
 AGENTS.md owns the workflow and approval rules. These outlines contain no feature
 decisions, completed checks or execution grants. Omit inapplicable filler.
 
+## Discovery — existing issue or optional discovery.md
+
+- **Question and boundary:** Person, actual input, useful result, authorized
+  investigation, exclusions and stopping condition.
+- **Evidence and alternatives:** Observed facts and their sources, assumptions,
+  competing approaches, missing evidence and minimum sufficient witnesses.
+- **Decisions:** Consequential questions, decision owners and attributed answers.
+- **Disposition:** Proceed, clarify, defer or stop, with reasons, selected scope
+  and the next permitted stage. A recommendation is distinct from authorization.
+
 ## Specification — spec.md
 
 - **Status and authority:** Draft or approved candidate; task grant and decision
