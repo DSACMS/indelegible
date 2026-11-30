@@ -161,11 +161,10 @@ originating case study, not a dependency or governing instruction source. Its
 adapted material was dedicated under CC0-1.0; [LICENSE](LICENSE) retains that
 notice's substantive text.
 
-`Tier2-outbound-full` at `832da47760ba993f202e22a6f0e7a2803b80959c` preserves the
-fuller edition's provenance, historical original, recovery handout, frozen synthetic
-evidence and outbound proposals. Main selectively restores participation documents
-and metadata while keeping one standing workflow in AGENTS.md. Ordinary harness
-use needs only the current files. The human authorized distribution of the
+[Earlier source attribution](https://github.com/DSACMS/indelegible/blob/832da47760ba993f202e22a6f0e7a2803b80959c/PROVENANCE.md)
+and its linked historical records remain in main's Git history. They retain the
+original exploratory note and qualified synthetic recovery evidence. Current
+guidance lives in the files here. The human authorized distribution of the
 historical original under CC0; no original date or sole authorship is inferred.
 
 ## Public domain

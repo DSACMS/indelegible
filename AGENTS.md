@@ -27,8 +27,8 @@ human's explicit boundaries; never discover credentials to make progress.
 
 Stage explicit paths or selected hunks, inspect the complete staged diff and
 whitespace, and commit only when authorized. Use Conventional Commit subjects.
-Preserve both original Git histories and `Tier2-outbound-full`. Local commit
-authority grants no push, remote change, tags, releases or history rewriting.
+Preserve both original Git histories. Local commit authority grants no push,
+remote change, tags, releases, branch deletion or history rewriting.
 Do not restore removed outbound scaffolding merely because it exists in history.
 
 ## Authority and artifact owners
